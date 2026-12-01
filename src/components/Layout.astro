@@ -1,77 +1,76 @@
 ---
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
+
+export interface Props {
+  title?: string;
+  bodyClass?: string;
+  landing?: boolean;
+  description?: string;
+  scripts?: string[];
+}
+
+const {
+  title = "Chocolaterie Perrier",
+  bodyClass = "",
+  landing = false,
+  description = "La Chocolaterie Perrier est un lieu vivant à Chavannes-près-Renens.",
+  scripts = [],
+} = Astro.props;
+
+const T = "/wp-content/themes/twentytwentythree-child";
+const P = "/wp-content/themes/twentytwentyone";
+const WP_BODY =
+  "wp-singular page-template wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme singular";
 ---
 
 <!DOCTYPE html>
-<html lang="fr" dir="ltr">
+<html lang="fr-FR">
 <head>
-  <meta charset="utf-8" />
+  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title></title>
-  <meta name="description" content="La Chocolaterie Perrier est un lieu vivant à Chavannes-près-Renens." />
-  <meta name="keywords" content="chocolaterie, perrier, chavannes-près-renens, atelier, art, culture, lausanne" />
-  
+  <title>{title}</title>
+  <meta name="robots" content="max-image-preview:large" />
+  <meta name="description" content={description} />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Chocolaterie Perrier" />
-  <meta property="og:description" content="Ancienne chocolaterie réhabilitée en espace culturel et atelier." />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
   <meta property="og:url" content="https://chocolaterieperrier.ch" />
   <meta property="og:locale" content="fr_CH" />
-  
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Chocolaterie Perrier" />
-  <meta name="twitter:description" content="Ancienne chocolaterie réhabilitée en espace culturel et atelier." />
-  
   <link rel="canonical" href="https://chocolaterieperrier.ch" />
-  <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
-  
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    
-    :root {
-      --color-bg: #fafaf7;
-      --color-text: #222;
-      --color-muted: #666;
-      --color-accent: #b8860b;
-      --color-border: #e8e8e3;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
-      --font-serif: 'Georgia', serif;
-    }
-    
-    body {
-      font-family: var(--font-sans);
-      color: var(--color-text);
-      background: var(--color-bg);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    
-    a { color: var(--color-accent); text-decoration: none; transition: opacity 0.2s; }
-    a:hover { opacity: 0.8; }
-    
-    img { max-width: 100%; height: auto; display: block; }
-    
-    address { font-style: normal; }
-    
-    @media (prefers-color-scheme: dark) {
-      body { background: #1a1a18; color: #ddd; }
-      .site-header { background: rgba(26,26,24,0.95); border-bottom-color: #333; }
-      .main-nav-desktop a { color: #ccc; }
-      footer { background: #111; }
-    }
-  </style>
+  <link rel="icon" href="/wp-content/uploads/2023/10/cropped-tetedechoc_web-1-32x32.png" sizes="32x32" />
+  <link rel="icon" href="/wp-content/uploads/2023/10/cropped-tetedechoc_web-1-192x192.png" sizes="192x192" />
+  <link rel="stylesheet" href="/wp-content/wp-inline.css" />
+  <link rel="stylesheet" href={P + "/assets/css/custom-color-overrides.css"} />
+  <link rel="stylesheet" href={T + "/normalize.css"} />
+  <link rel="stylesheet" href={P + "/style.css"} />
+  <link rel="stylesheet" href={T + "/style.css"} />
+  <link rel="stylesheet" href={T + "/css/header.css"} />
+  <link rel="stylesheet" href={T + "/css/footer.css"} />
+  <link rel="stylesheet" href={T + "/css/landing-page.css"} />
+  <link rel="stylesheet" href="/styles/mobile-ux.css" />
 </head>
-<body>
-  <Header />
-  
-  <main id="main-content">
-    <slot />
-  </main>
-  
-  <Footer />
+<body class={`${WP_BODY} ${bodyClass}`.trim()}>
+  {
+    landing ? (
+      <slot />
+    ) : (
+      <>
+        <Header />
+        <div id="content" class="site-content">
+          <slot />
+        </div>
+        <Footer />
+      </>
+    )
+  }
+  <script is:inline>
+    function navigateTo(url) {
+      window.location.href = url;
+    }
+  </script>
+  <script is:inline src={T + "/js/menu.js"}></script>
+  <script is:inline src={T + "/js/carousel.js"}></script>
+  {scripts.map((s) => <script is:inline src={T + "/js/" + s}></script>)}
 </body>
 </html>
-
-<style is:global>
-  .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
-</style>

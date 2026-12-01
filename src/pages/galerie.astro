@@ -1,52 +1,12 @@
 ---
 import Layout from "../components/Layout.astro";
+import { pageByName } from "../data/pages";
+import { loadHtml } from "../data/loadHtml";
 
-export const head = {
-  title: "Galerie",
-  description: "Photos de la Chocolaterie Perrier et de ses espaces.",
-  keywords: `"chocolaterie, perrier, chavannes-près-renens, galerie"`
-};
+const p = pageByName("galerie");
+const html = loadHtml(p.file);
 ---
 
-<Layout frontmatter={head}><section class="content-page">
-    <div class="container">
-      <article class="page-content">
-        <header class="page-header">
-          <h1>Galerie</h1>
-          <p class="page-intro">Photos de la Chocolaterie Perrier et de ses espaces.</p>
-        </header>
-
-<figure class="page-hero-image"><img src="/images/000_pont12.jpg" alt="Chocolaterie Perrier © Julie Masson" loading="lazy"/></figure>
-
-<div class="page-text">
-  <h2 style="margin-top:2rem;">Galerie photo</h2>
-  <p>Découvrez la Chocolaterie Perrier à travers ces photos réalisées par Julie Masson.</p>
-
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin-top:1.5rem;">
-    <figure style="margin:0;"><img src="/images/000_pont12.jpg" alt="Pont 12 Architectes" loading="lazy"/></figure>
-    <figure style="margin:0;"><img src="/images/001_usine-mg8961.jpg" alt="Ancienne usine Perrier © Julie Masson" loading="lazy"/></figure>
-    <figure style="margin:0;"><img src="/images/002_20220925.jpg" alt="PCI Ouest Lausannois" loading="lazy"/></figure>
-    <figure style="margin:0;"><img src="/images/003_mk10.jpg" alt="Marco K" loading="lazy"/></figure>
-    <figure style="margin:0;"><img src="/images/004_interval1.jpg" alt="Interval Paysage" loading="lazy"/></figure>
-    <figure style="margin:0;"><img src="/images/006_violaine-knecht.jpg" alt="Violaine Knecht © Julie Masson" loading="lazy"/></figure>
-    <figure style="margin:0;"><img src="/images/007_choco7.jpg" alt="Chocolaterie Perrier" loading="lazy"/></figure>
-    <figure style="margin:0;"><img src="/images/008_charpente.jpg" alt="La Charpente" loading="lazy"/></figure>
-    <figure style="margin:0;"><img src="/images/010_usine-mg0029.jpg" alt="Usine Perrier © Julie Masson" loading="lazy"/></figure>
-  </div>
-</div>
-
-      </article>
-    </div>
-  </section>
+<Layout title={p.title} bodyClass={p.bodyClass} scripts={p.scripts}>
+  <Fragment set:html={html} />
 </Layout>
-
-<style>
-  .content-page { padding-top: 70px; min-height: 100vh; background: linear-gradient(135deg, #f8f8f8 0%, #fff 100%); }
-  .page-content { max-width: 800px; margin: 0 auto; padding: 3rem 2rem; }
-  .page-header { text-align: center; margin-bottom: 3rem; }
-  .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 300; letter-spacing: 0.1em; color: #222; margin-bottom: 1rem; text-transform: uppercase; }
-  .page-intro { font-size: 1.15rem; line-height: 1.7; color: #666; font-style: italic; max-width: 600px; margin: 0 auto; }
-  .page-text { margin-top: 2rem; line-height: 1.8; color: #444; padding-top: 2rem; border-top: 1px solid #eee; }
-  .page-text address { font-style: normal; line-height: 1.8; opacity: 0.85; margin-bottom: 1rem; }
-  @media (max-width: 768px) { .page-content { padding: 2rem 1rem; } }
-</style>

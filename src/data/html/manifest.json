@@ -1,0 +1,331 @@
+{
+ "actualites": {
+  "title": "Actualités – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-actu page-template-template-actu-php page page-id-28855 page-parent wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "actualites.html",
+  "kind": "page",
+  "chars": 1786
+ },
+ "actualites_katherine-muller": {
+  "title": "KATHERINE MULLER – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-actualite page-template-template-actualite-php page page-id-29195 page-child parent-pageid-28855 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "actualites/katherine-muller.html",
+  "kind": "page",
+  "chars": 780
+ },
+ "actualites_la-charpente": {
+  "title": "La Charpente – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-lacharpente page-template-template-lacharpente-php page page-id-29266 page-child parent-pageid-28855 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "actualites/la-charpente.html",
+  "kind": "page",
+  "chars": 2187
+ },
+ "actualites_mk": {
+  "title": "MK – Aperti – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-actualite page-template-template-actualite-php page page-id-29217 page-child parent-pageid-28855 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "actualites/mk.html",
+  "kind": "page",
+  "chars": 1439
+ },
+ "association": {
+  "title": "Association Chocolaterie Perrier – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-association page-template-template-association-php page page-id-29277 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "association.html",
+  "kind": "page",
+  "chars": 1612
+ },
+ "ateliers": {
+  "title": "Ateliers – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-ateliers page-template-template-ateliers-php page page-id-28865 page-parent wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers.html",
+  "kind": "page",
+  "chars": 33715
+ },
+ "ateliers__acade": {
+  "title": "ACADE – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-acade page-template-template-acade-php page page-id-28922 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/acade.html",
+  "kind": "page",
+  "chars": 2407
+ },
+ "ateliers__anne-cecile-moser": {
+  "title": "Anne-Cécile Moser – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-marc-batalla page-template-template-marc-batalla-php page page-id-29425 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/anne-cecile-moser.html",
+  "kind": "page",
+  "chars": 2597
+ },
+ "ateliers__anne-peverelli": {
+  "title": "Anne Peverelli – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-anne-peverelli page-template-template-anne-peverelli-php page page-id-29257 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/anne-peverelli.html",
+  "kind": "page",
+  "chars": 4163
+ },
+ "ateliers__atelier-poisson": {
+  "title": "Atelier Poisson – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-atelier-poisson page-template-template-atelier-poisson-php page page-id-28877 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/atelier-poisson.html",
+  "kind": "page",
+  "chars": 4088
+ },
+ "ateliers__chocollectif": {
+  "title": "Chocollectif – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-chocollectif page-template-template-chocollectif-php page page-id-28929 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/chocollectif.html",
+  "kind": "page",
+  "chars": 1563
+ },
+ "ateliers__cindy-jaunin": {
+  "title": "Cindy Jaunin – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-cindy-jaunin page-template-template-cindy-jaunin-php page page-id-28914 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/cindy-jaunin.html",
+  "kind": "page",
+  "chars": 3432
+ },
+ "ateliers__copystart": {
+  "title": "Copystart – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-copystart page-template-template-copystart-php page page-id-29272 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/copystart.html",
+  "kind": "page",
+  "chars": 2654
+ },
+ "ateliers__dominique-troillet": {
+  "title": "Dominique Troillet – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-dominique-troillet page-template-template-dominique-troillet-php page page-id-28902 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/dominique-troillet.html",
+  "kind": "page",
+  "chars": 3227
+ },
+ "ateliers__editions-empreintes": {
+  "title": "Editions Empreintes – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-empreintes page-template-template-empreintes-php page page-id-28867 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/editions-empreintes.html",
+  "kind": "page",
+  "chars": 3614
+ },
+ "ateliers__emmanuel-baud-2": {
+  "title": "Emmanuel Baud – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-baud page-template-template-baud-php page page-id-29270 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/emmanuel-baud-2.html",
+  "kind": "page",
+  "chars": 1691
+ },
+ "ateliers__encre-plomb": {
+  "title": "Encre & Plomb – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-encre-plomb page-template-template-encre-plomb-php page page-id-28908 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/encre-plomb.html",
+  "kind": "page",
+  "chars": 7650
+ },
+ "ateliers__eva-ascoli": {
+  "title": "Eva Ascoli – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-eva-ascoli page-template-template-eva-ascoli-php page page-id-28916 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/eva-ascoli.html",
+  "kind": "page",
+  "chars": 2484
+ },
+ "ateliers__field-of-practice": {
+  "title": "Field of Practice – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-marc-batalla page-template-template-marc-batalla-php page page-id-29410 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/field-of-practice.html",
+  "kind": "page",
+  "chars": 2435
+ },
+ "ateliers__florence-gaist": {
+  "title": "Florence Gaist – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-atelier2 page-template-template-atelier2-php page page-id-28869 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/florence-gaist.html",
+  "kind": "page",
+  "chars": 4699
+ },
+ "ateliers__h-projects": {
+  "title": "H.Projects – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-hprojects page-template-template-hprojects-php page page-id-29259 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/h-projects.html",
+  "kind": "page",
+  "chars": 1930
+ },
+ "ateliers__interval-paysage": {
+  "title": "Interval Paysage – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-interval page-template-template-interval-php page page-id-28871 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/interval-paysage.html",
+  "kind": "page",
+  "chars": 5440
+ },
+ "ateliers__jean-scheurer": {
+  "title": "Jean Scheurer – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-atelier4 page-template-template-atelier4-php page page-id-28873 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/jean-scheurer.html",
+  "kind": "page",
+  "chars": 2447
+ },
+ "ateliers__joaquim-evers": {
+  "title": "Joaquim Evers – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-evers page-template-template-evers-php page page-id-29268 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/joaquim-evers.html",
+  "kind": "page",
+  "chars": 1912
+ },
+ "ateliers__katherine-muller": {
+  "title": "Katherine Muller – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-katherine-muller page-template-template-katherine-muller-php page page-id-28875 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/katherine-muller.html",
+  "kind": "page",
+  "chars": 2912
+ },
+ "ateliers__lorenz-nussbaumer": {
+  "title": "Lorenz Nussbaumer – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-lorenz page-template-template-lorenz-php page page-id-28926 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/lorenz-nussbaumer.html",
+  "kind": "page",
+  "chars": 2798
+ },
+ "ateliers__lumiere-brute-studio": {
+  "title": "Lumière Brute Studio – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-copystart page-template-template-copystart-php page page-id-29396 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/lumiere-brute-studio.html",
+  "kind": "page",
+  "chars": 2050
+ },
+ "ateliers__marc-batalla": {
+  "title": "Marc Batalla – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-marc-batalla page-template-template-marc-batalla-php page page-id-28910 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/marc-batalla.html",
+  "kind": "page",
+  "chars": 2827
+ },
+ "ateliers__marco-k": {
+  "title": "Marco K. – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-marco-k page-template-template-marco-k-php page page-id-28918 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/marco-k.html",
+  "kind": "page",
+  "chars": 1864
+ },
+ "ateliers__meca-pro-automobile": {
+  "title": "Meca Pro Automobile – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-meca page-template-template-meca-php page page-id-28936 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/meca-pro-automobile.html",
+  "kind": "page",
+  "chars": 3496
+ },
+ "ateliers__michel-blondel": {
+  "title": "Michel Blondel – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-michel-blondel page-template-template-michel-blondel-php page page-id-28896 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/michel-blondel.html",
+  "kind": "page",
+  "chars": 2103
+ },
+ "ateliers__mk": {
+  "title": "MK – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-mk page-template-template-mk-php page page-id-28898 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/mk.html",
+  "kind": "page",
+  "chars": 3456
+ },
+ "ateliers__nora-delanoe": {
+  "title": "Nora Delanoë – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-nora-delanoe page-template-template-nora-delanoe-php page page-id-28894 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/nora-delanoe.html",
+  "kind": "page",
+  "chars": 2873
+ },
+ "ateliers__pci-ouest-lausannois": {
+  "title": "PCi Ouest Lausannois – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-pc page-template-template-pc-php page page-id-28934 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/pci-ouest-lausannois.html",
+  "kind": "page",
+  "chars": 2135
+ },
+ "ateliers__pont-12": {
+  "title": "Pont 12 – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-pont12 page-template-template-pont12-php page page-id-28879 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/pont-12.html",
+  "kind": "page",
+  "chars": 4054
+ },
+ "ateliers__schauenberg": {
+  "title": "Schauenberg – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-schauenberg page-template-template-schauenberg-php page page-id-28920 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/schauenberg.html",
+  "kind": "page",
+  "chars": 2664
+ },
+ "ateliers__silvia-weber": {
+  "title": "Silvia Weber – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-silvia-weber page-template-template-silvia-weber-php page page-id-28900 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/silvia-weber.html",
+  "kind": "page",
+  "chars": 4208
+ },
+ "ateliers__studio-dinguerie": {
+  "title": "Studio Dinguerie – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-anne-peverelli page-template-template-anne-peverelli-php page page-id-29385 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/studio-dinguerie.html",
+  "kind": "page",
+  "chars": 2504
+ },
+ "ateliers__violaine-knecht": {
+  "title": "Violaine Knecht – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-violaine-knecht page-template-template-violaine-knecht-php page page-id-28904 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/violaine-knecht.html",
+  "kind": "page",
+  "chars": 4212
+ },
+ "ateliers_exposition-dominique-troillet": {
+  "title": "EXPOSITION DOMINIQUE TROILLET – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-actualite page-template-template-actualite-php page page-id-29185 page-child parent-pageid-28865 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "ateliers/exposition-dominique-troillet.html",
+  "kind": "page",
+  "chars": 1673
+ },
+ "aujourdhui": {
+  "title": "Aujourd’hui – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-auj page-template-template-auj-php page page-id-28857 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "aujourdhui.html",
+  "kind": "page",
+  "chars": 2161
+ },
+ "galerie": {
+  "title": "Galerie – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-galerie page-template-template-galerie-php page page-id-28883 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "galerie.html",
+  "kind": "page",
+  "chars": 2732
+ },
+ "histoire": {
+  "title": "Histoire – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-histoire page-template-template-histoire-php page page-id-28863 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "histoire.html",
+  "kind": "page",
+  "chars": 16743
+ },
+ "home": {
+  "title": "Home – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-homepage page-template-template-homepage-php page page-id-28845 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "home.html",
+  "kind": "page",
+  "chars": 5645
+ },
+ "portes-ouvertes": {
+  "title": "Portes ouvertes – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-po page-template-template-po-php page page-id-29254 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "portes-ouvertes.html",
+  "kind": "page",
+  "chars": 2884
+ },
+ "pratique": {
+  "title": "Pratique – Chocolaterie Perrier",
+  "body_class": "wp-singular page-template page-template-template-pratique page-template-template-pratique-php page page-id-28861 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "pratique.html",
+  "kind": "page",
+  "chars": 1176
+ },
+ "root": {
+  "title": "Chocolaterie Perrier",
+  "body_class": "home wp-singular page-template page-template-template-landing page-template-template-landing-php page page-id-28836 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyone wp-child-theme-twentytwentythree-child is-light-theme no-js singular",
+  "file": "root.html",
+  "kind": "landing",
+  "chars": 314
+ }
+}

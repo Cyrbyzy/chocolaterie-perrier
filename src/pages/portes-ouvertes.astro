@@ -1,59 +1,12 @@
 ---
 import Layout from "../components/Layout.astro";
+import { pageByName } from "../data/pages";
+import { loadHtml } from "../data/loadHtml";
 
-export const head = {
-  title: "Portes Ouvertes",
-  description: "Événements et portes ouvertes à la Chocolaterie Perrier.",
-  keywords: `"chocolaterie, perrier, chavannes-près-renens, portes-ouvertes"`
-};
+const p = pageByName("portes-ouvertes");
+const html = loadHtml(p.file);
 ---
 
-<Layout frontmatter={head}><section class="content-page">
-    <div class="container">
-      <article class="page-content">
-        <header class="page-header">
-          <h1>Portes Ouvertes</h1>
-          <p class="page-intro">Portes ouvertes de la Chocolaterie Perrier, trésor de l'Ouest lausannois.</p>
-        </header>
-
-<figure class="page-hero-image"><img src="/images/po/img-po.jpg" alt="Événement Portes Ouvertes Chocolaterie Perrier" loading="lazy" width="1200" height="600"/></figure>
-
-<div class="page-text">
-  <h2 style="margin-top:2rem;">Portes Ouvertes de la Chocolaterie Perrier</h2>
-  <p>« Trésor de l'Ouest lausannois », Épisode trois !</p>
-  <p>L'entrée par l'Avenue de la Gare est imposante ; une grille (ouverte, mais observez-la), puis une vaste cour qui traverse l'espace jusqu'à la Rue Centrale. Belle perspective. Le cœur d'un labyrinthe, que nous vous invitons à explorer. À droite et à gauche, des entrées mystérieuses, des escaliers (certains en marbre !), des verrières guère translucides.</p>
-  <p>Plus d'une vingtaine d'ateliers de la Chocolaterie Perrier ouvrent leurs portes et vous invitent à déambuler dans des locaux dont l'architecture est magnifique. Menuisier, architectes, paysagistes, photographes, bijoutière, peintres, éditeur, art-thérapeutes, imprimeur, Musée Encre et Plomb, graphistes, et tous les autres : un microcosme extraordinairement vivant et créatif.</p>
-
-  <section style="margin:2rem 0;padding:1.5rem;background:var(--color-bg);border-radius:8px;">
-    <h2>Programme de la journée</h2>
-    <dl style="display:grid;gap:0.75rem;">
-      <dt><strong>10h – 17h</strong></dt><dd>Ouverture ateliers + démos</dd>
-      <dt><strong>10h – 22h</strong></dt><dd>Salle Perrier : Exposition, bar et petite restauration</dd>
-      <dt><strong>17h30 – 19h00</strong></dt><dd>Histoires en images de la Chocolaterie Perrier : Projection animée par François Jolliet (Pont12)</dd>
-      <dt><strong>19h – 22h</strong></dt><dd>DJ set – Dj Poz</dd>
-    </dl>
-  </section>
-
-  <address style="font-style:normal;margin-top:2rem;">
-    <strong>Chocolaterie Perrier</strong><br/>
-    Avenue de la Gare 34, 1022 Chavannes-près-Renens<br/>
-    Contact : <a href="mailto:manifestations@chavannes.ch">manifestations@chavannes.ch</a>
-  </address>
-  <p><em>Projet initié par la Commune de Chavannes-près-Renens</em></p>
-</div>
-
-      </article>
-    </div>
-  </section>
+<Layout title={p.title} bodyClass={p.bodyClass} scripts={p.scripts}>
+  <Fragment set:html={html} />
 </Layout>
-
-<style>
-  .content-page { padding-top: 70px; min-height: 100vh; background: linear-gradient(135deg, #f8f8f8 0%, #fff 100%); }
-  .page-content { max-width: 800px; margin: 0 auto; padding: 3rem 2rem; }
-  .page-header { text-align: center; margin-bottom: 3rem; }
-  .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 300; letter-spacing: 0.1em; color: #222; margin-bottom: 1rem; text-transform: uppercase; }
-  .page-intro { font-size: 1.15rem; line-height: 1.7; color: #666; font-style: italic; max-width: 600px; margin: 0 auto; }
-  .page-text { margin-top: 2rem; line-height: 1.8; color: #444; padding-top: 2rem; border-top: 1px solid #eee; }
-  .page-text address { font-style: normal; line-height: 1.8; opacity: 0.85; margin-bottom: 1rem; }
-  @media (max-width: 768px) { .page-content { padding: 2rem 1rem; } }
-</style>

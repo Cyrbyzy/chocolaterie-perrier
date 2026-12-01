@@ -1,51 +1,12 @@
 ---
 import Layout from "../components/Layout.astro";
+import { pageByName } from "../data/pages";
+import { loadHtml } from "../data/loadHtml";
 
-export const head = {
-  title: "Aujourd'hui",
-  description: "La Chocolaterie de Chavannes aujourd'hui — un lieu de mémoire et de renouveau.",
-  keywords: `"chocolaterie, perrier, chavannes-près-renens, aujourdhui"`
-};
+const p = pageByName("aujourdhui");
+const html = loadHtml(p.file);
 ---
 
-<Layout frontmatter={head}><section class="content-page">
-    <div class="container">
-      <article class="page-content">
-        <header class="page-header">
-          <h1>Aujourd'hui</h1>
-          <p class="page-intro">La Chocolaterie de Chavannes aujourd'hui — un lieu de mémoire et de renouveau.</p>
-        </header>
-
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-bottom:2rem;">
-  <figure style="margin:0;"><img src="/images/auj/auj1.jpg" alt="Chocolaterie Perrier © Julie Masson" loading="lazy"/></figure>
-  <figure style="margin:0;"><img src="/images/auj/auj3.jpg" alt="Chocolaterie Perrier © Julie Masson" loading="lazy"/></figure>
-  <figure style="margin:0;"><img src="/images/auj/usine-mg8797.jpg" alt="Ancienne usine Perrier © Julie Masson" loading="lazy"/></figure>
-  <figure style="margin:0;"><img src="/images/auj/usine-mg8807.jpg" alt="Ancienne usine Perrier © Julie Masson" loading="lazy"/></figure>
-  <figure style="margin:0;"><img src="/images/auj/usine-mg8810.jpg" alt="Ancienne usine Perrier © Julie Masson" loading="lazy"/></figure>
-</div>
-<div class="page-text">
-  <p>La Chocolaterie de Chavannes est un exemple parmi tant d'autres dans l'Ouest lausannois. Jadis une usine prospère et fierté du quartier, elle a ensuite connu le déclin avant de disparaître. Elle rejoint la liste d'entreprises comme Perrier, Iril, Filtrona, Castolin, Kodak, Jallut, IRL, Bobst, Veillon et bien d'autres. Ces piliers de la région ont, pour diverses raisons, cessé leurs activités, laissant leurs employés sans emploi et rendant leurs sites obsolètes.</p>
-  <p>Cela a plongé l'Ouest lausannois dans une crise économique et sociale. Depuis, ces emplacements ont été réhabilités, parfois après d'importantes transformations, ou par une simple réoccupation. Aujourd'hui, ils offrent des espaces de liberté et d'opportunité, conférant à l'Ouest lausannois son caractère unique.</p>
-  <address style="font-style:normal;margin-top:2rem;">
-    <strong>Chocolaterie Perrier</strong><br/>
-    Avenue de la Gare 34, 1022 Chavannes-près-Renens<br/>
-    Contact : <a href="mailto:manifestations@chavannes.ch">manifestations@chavannes.ch</a>
-  </address>
-  <p><em>Projet initié par la Commune de Chavannes-près-Renens</em></p>
-</div>
-
-      </article>
-    </div>
-  </section>
+<Layout title={p.title} bodyClass={p.bodyClass} scripts={p.scripts}>
+  <Fragment set:html={html} />
 </Layout>
-
-<style>
-  .content-page { padding-top: 70px; min-height: 100vh; background: linear-gradient(135deg, #f8f8f8 0%, #fff 100%); }
-  .page-content { max-width: 800px; margin: 0 auto; padding: 3rem 2rem; }
-  .page-header { text-align: center; margin-bottom: 3rem; }
-  .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 300; letter-spacing: 0.1em; color: #222; margin-bottom: 1rem; text-transform: uppercase; }
-  .page-intro { font-size: 1.15rem; line-height: 1.7; color: #666; font-style: italic; max-width: 600px; margin: 0 auto; }
-  .page-text { margin-top: 2rem; line-height: 1.8; color: #444; padding-top: 2rem; border-top: 1px solid #eee; }
-  .page-text address { font-style: normal; line-height: 1.8; opacity: 0.85; margin-bottom: 1rem; }
-  @media (max-width: 768px) { .page-content { padding: 2rem 1rem; } }
-</style>
