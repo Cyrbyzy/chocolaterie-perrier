@@ -8,8 +8,7 @@ export const head = {
 };
 ---
 
-<Layout frontmatter={head}>
-  <section class="content-page">
+<Layout frontmatter={head}><section class="content-page">
     <div class="container">
       <article class="page-content">
         <header class="page-header">
@@ -17,27 +16,25 @@ export const head = {
           <p class="page-intro">Photos de la Chocolaterie Perrier et de ses espaces.</p>
         </header>
 
-        <figure class="page-hero-image">
-          <img 
-            src="/images/galerie/gal-main.jpg" 
-            alt="Galerie – Chocolaterie Perrier"
-            loading="lazy"
-            width="1200"
-            height="600"
-          />
-        </figure>
+<figure class="page-hero-image"><img src="/images/000_pont12.jpg" alt="Chocolaterie Perrier © Julie Masson" loading="lazy"/></figure>
 
-        <div class="page-text">
-          <address>
-            <strong>Chocolaterie Perrier</strong><br />
-            Avenue de la Gare 34<br />
-            1022 Chavannes-près-Renens<br />
-            Suisse
-          </address>
+<div class="page-text">
+  <h2 style="margin-top:2rem;">Galerie photo</h2>
+  <p>Découvrez la Chocolaterie Perrier à travers ces photos réalisées par Julie Masson.</p>
 
-          <p>Contact : <a href="mailto:manifestations@chavannes.ch">manifestations@chavannes.ch</a></p>
-          <p><em>Projet initié par la Commune de Chavannes-près-Renens</em></p>
-        </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin-top:1.5rem;">
+    <figure style="margin:0;"><img src="/images/000_pont12.jpg" alt="Pont 12 Architectes" loading="lazy"/></figure>
+    <figure style="margin:0;"><img src="/images/001_usine-mg8961.jpg" alt="Ancienne usine Perrier © Julie Masson" loading="lazy"/></figure>
+    <figure style="margin:0;"><img src="/images/002_20220925.jpg" alt="PCI Ouest Lausannois" loading="lazy"/></figure>
+    <figure style="margin:0;"><img src="/images/003_mk10.jpg" alt="Marco K" loading="lazy"/></figure>
+    <figure style="margin:0;"><img src="/images/004_interval1.jpg" alt="Interval Paysage" loading="lazy"/></figure>
+    <figure style="margin:0;"><img src="/images/006_violaine-knecht.jpg" alt="Violaine Knecht © Julie Masson" loading="lazy"/></figure>
+    <figure style="margin:0;"><img src="/images/007_choco7.jpg" alt="Chocolaterie Perrier" loading="lazy"/></figure>
+    <figure style="margin:0;"><img src="/images/008_charpente.jpg" alt="La Charpente" loading="lazy"/></figure>
+    <figure style="margin:0;"><img src="/images/010_usine-mg0029.jpg" alt="Usine Perrier © Julie Masson" loading="lazy"/></figure>
+  </div>
+</div>
+
       </article>
     </div>
   </section>
@@ -49,8 +46,6 @@ export const head = {
   .page-header { text-align: center; margin-bottom: 3rem; }
   .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 300; letter-spacing: 0.1em; color: #222; margin-bottom: 1rem; text-transform: uppercase; }
   .page-intro { font-size: 1.15rem; line-height: 1.7; color: #666; font-style: italic; max-width: 600px; margin: 0 auto; }
-  .page-hero-image { margin: 2rem 0; text-align: center; }
-  .page-hero-image img { max-width: 100%; height: auto; border-radius: 2px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
   .page-text { margin-top: 2rem; line-height: 1.8; color: #444; padding-top: 2rem; border-top: 1px solid #eee; }
   .page-text address { font-style: normal; line-height: 1.8; opacity: 0.85; margin-bottom: 1rem; }
   @media (max-width: 768px) { .page-content { padding: 2rem 1rem; } }

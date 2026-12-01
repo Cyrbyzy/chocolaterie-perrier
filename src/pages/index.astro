@@ -1,12 +1,6 @@
 ---
 import Layout from "../components/Layout.astro";
 
-export const head = {
-  title: "Accueil",
-  description: "La Chocolaterie Perrier est un lieu vivant à Chavannes-près-Renens, hébergeant artistes, artisans et entreprises dans l'ancienne usine de chocolat.",
-  keywords: `"chocolaterie, perrier, chavannes-près-renens, atelier, art, culture, lausanne"`
-};
-
 const navLinks = [
   { href: "/portes-ouvertes/", label: "Portes Ouvertes" },
   { href: "/aujourdhui/", label: "Aujourd'hui" },
@@ -19,87 +13,90 @@ const navLinks = [
 ];
 
 const ateliers = [
-  { slug: "copystart", name: "Copystart" },
-  { slug: "acade", name: "Acade" },
-  { slug: "anne-peverelli", name: "Anne Peverelli" },
-  { slug: "cindy-jaunin", name: "Cindy Jaunin" },
-  { slug: "dominique-troillet", name: "Dominique Troillet" },
-  { slug: "editions-empreintes", name: "Éditions Empreintes" },
-  { slug: "emmanuel-baud", name: "Emmanuel Baud" },
-  { slug: "eva-ascoli", name: "Eva Ascoli" },
-  { slug: "field-of-practice", name: "Field of Practice" },
-  { slug: "florence-gaist", name: "Florence Gaist" },
-  { slug: "h-projects", name: "H.Projects" },
-  { slug: "jean-scheurer", name: "Jean Scheurer" },
-  { slug: "joaquim-evers", name: "Joaquim Evers" },
-  { slug: "interval-paysage", name: "Interval Paysage" },
-  { slug: "katherine-muller", name: "Katherine Müller" },
-  { slug: "lorenz-nussbaumer", name: "Lorenz Nussbaumer" },
-  { slug: "lumiere-brute-studio", name: "Lumière Brute Studio" },
-  { slug: "marco-k", name: "Marco K" },
-  { slug: "meca-pro-automobile", name: "Meca Pro Automobile" },
-  { slug: "mk", name: "MK" },
-  { slug: "michel-blondel", name: "Michel Blondel" },
-  { slug: "nora-delanoe", name: "Nora Delanoë" },
-  { slug: "pci-ouest-lausannois", name: "PCI Ouest Lausannois" },
-  { slug: "pont-12", name: "Pont 12 Architectes" },
-  { slug: "schauenberg", name: "Jean Claude Schauenberg" },
-  { slug: "silvia-weber", name: "Silvia Weber" },
-  { slug: "studio-dinguerie", name: "Studio Dinguerie" },
-  { slug: "virolaine-knecht", name: "Violaine Knecht" },
-  { slug: "atelier-poisson", name: "Atelier Poisson" },
-  { slug: "encre-plomb", name: "Encre & Plomb" },
-  { slug: "chocolectif", name: "Chocollectif" },
-  { slug: "anne-cecile-moser", name: "Anne Cécile Moser" },
+  { slug: "copystart", name: "Copystart", category: "Impression" },
+  { slug: "acade", name: "Académie Académique", category: "Art" },
+  { slug: "anne-peverelli", name: "Anne Peverelli", category: "Art-thérapie" },
+  { slug: "cindy-jaunin", name: "Cindy Jaunin", category: "Bijoux" },
+  { slug: "dominique-troillet", name: "Dominique Troillet", category: "Photographie" },
+  { slug: "editions-empreintes", name: "Éditions Empreintes", category: "Édition" },
+  { slug: "emmanuel-baud", name: "Emmanuel Baud", category: "Art" },
+  { slug: "eva-ascoli", name: "Eva Ascoli", category: "Thérapie" },
+  { slug: "field-of-practice", name: "Field of Practice", category: "Design" },
+  { slug: "florence-gaist", name: "Florence Gaist", category: "Art" },
+  { slug: "h-projects", name: "H.Projects", category: "Architecture" },
+  { slug: "jean-scheurer", name: "Les Ami\u00b7es de Jean Scheurer", category: "Arts plastiques" },
+  { slug: "joaquim-evers", name: "Joaquim Evers", category: "Sculpture" },
+  { slug: "interval-paysage", name: "Interval Paysage", category: "Architecture paysagiste" },
+  { slug: "katherine-muller", name: "Katherine M\u00fcller", category: "Art" },
+  { slug: "lorenz-nussbaumer", name: "Lorenz Nussbaumer", category: "Design" },
+  { slug: "lumiere-brute-studio", name: "Lumi\u00e8re Brute Studio", category: "Photographie" },
+  { slug: "marco-k", name: "Marco K", category: "Design" },
+  { slug: "meca-pro-automobile", name: "Meca Pro Automobile", category: "Mécanique" },
+  { slug: "mk-aperti", name: "MK Aperti", category: "Design" },
+  { slug: "michel-blondel", name: "Michel Blondel", category: "Arts plastiques" },
+  { slug: "nora-delanoe", name: "Nora Delano\u00eb", category: "Art" },
+  { slug: "pci-ouest-lausannois", name: "PCI Ouest Lausannois", category: "Protection civile" },
+  { slug: "pont-12", name: "Pont 12 Architectes", category: "Architecture" },
+  { slug: "schauenberg", name: "Jean Claude Schauenberg", category: "Photographie" },
+  { slug: "silvia-weber", name: "Silvia Weber", category: "Gravure" },
+  { slug: "studio-dinguerie", name: "Studio Dinguerie", category: "Design" },
+  { slug: "virolaine-knecht", name: "Violaine Knecht", category: "Bijoux" },
+  { slug: "atelier-poisson", name: "Atelier Poisson", category: "Graphisme" },
+  { slug: "encre-plomb", name: "Encre & Plomb", category: "Imprimerie historique" },
+  { slug: "chocolectif", name: "Chocollectif", category: "Artisanat" },
+  { slug: "anne-cecile-moser", name: "Anne-Cécile Moser", category: "Design" },
 ];
 
-// JSON-LD for Organization
-const orgSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Chocolaterie Perrier",
-  "url": "https://chocolaterieperrier.ch",
-  "logo": "https://chocolaterieperrier.ch/images/logo.svg",
-  "description": "Ancienne chocolaterie réhabilitée en espace culturel et atelier à Chavannes-près-Renens",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Avenue de la Gare 34",
-    "addressLocality": "Chavannes-près-Renens",
-    "postalCode": "1022",
-    "addressCountry": "CH"
-  },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "email": "manifestations@chavannes.ch"
-  },
-  "sameAs": []
+export const head = {
+  title: "Chocolaterie Perrier \u2013 Espace culturel et ateliers \u00e0 Chavannes-près-Renens",
+  description: "Ancienne chocolaterie industrielle réhabilitée en 1985 en lieu pluridisciplinaire, hébergeant plus de vingt ateliers d'artistes, artisans et entreprises au cœur de l'Ouest lausannois.",
+  ogType: "website",
+  ogTitle: "Chocolaterie Perrier",
+  ogDescription: "Ancienne chocolaterie réhabilitée en espace culturel",
 };
 ---
 
-<Layout frontmatter={head}>
+<Layout>
   <script type="application/ld+json">
-    {JSON.stringify(orgSchema)}
+  {{{JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Chocolaterie Perrier",
+    "url": "https://chocolaterieperrier.ch",
+    "logo": "/images/logo.svg",
+    "description": "Ancienne chocolaterie réhabilitée en espace culturel et ateliers",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenue de la Gare 34",
+      "addressLocality": "Chavannes-près-Renens",
+      "postalCode": "1022",
+      "addressCountry": "CH"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "manifestations@chavannes.ch",
+      "contactType": "information"
+    }
+  })}}}
   </script>
-  
+
   {/* Hero */}
-  <section class="hero">
-    <div class="hero-inner">
-      <h1 class="hero-title">Chocolaterie Perrier</h1>
-      <p class="hero-subtitle">Avenue de la Gare 34 · 1022 Chavannes-près-Renens</p>
+  <section class="hero" aria-label="Accueil">
+    <div class="container">
+      <h1 class="hero-title">La Chocolaterie<br/>de Chavannes</h1>
+      <p class="hero-subtitle">Trésor de l'Ouest lausannois</p>
     </div>
   </section>
-  
+
   {/* Intro */}
-  <section class="intro-section">
+  <section class="intro" id="intro">
     <div class="container">
-      <p class="lead-text">
-        Jadis une usine prospère et fierté du quartier, elle a ensuite connu le déclin avant de disparaître. 
-        Aujourd'hui, la Chocolaterie de Chavannes offre des espaces de liberté et d'opportunité, conférant 
-        à l'Ouest lausannois son caractère unique.
+      <p>
+        Jadis une usine prospère et fierté du quartier, elle a ensuite connu le déclin avant de disparaître. Elle rejoint la liste d'entreprises comme Perrier, Iril, Filtrona, Castolin, Kodak, Jallut, IRL, Bobst, Veillon et bien d'autres. Ces piliers de la région ont, pour diverses raisons, cessé leurs activités, laissant leurs employés sans emploi et rendant leurs sites obsolètes. Cela a plongé l'Ouest lausannois dans une crise économique et sociale. Depuis, ces emplacements ont été réhabilités, parfois après d'importantes transformations, ou par une simple réoccupation. Aujourd'hui, ils offrent des espaces de liberté et d'opportunité, conférant à l'Ouest lausannois son caractère unique.
       </p>
     </div>
   </section>
-  
+
   {/* Navigation */}
   <nav class="main-nav-desktop" aria-label="Navigation principale">
     <ul>
@@ -108,8 +105,8 @@ const orgSchema = {
       ))}
     </ul>
   </nav>
-  
-  {/* Ateliers grid preview */}
+
+  {/* Ateliers preview */}
   <section class="ateliers-preview">
     <div class="container">
       <h2 class="section-title">Les Ateliers</h2>
@@ -124,191 +121,13 @@ const orgSchema = {
       <a href="/ateliers/" class="see-all">Voir tous les ateliers →</a>
     </div>
   </section>
-  
-  {/* Gallery preview */}
-  <section class="gallery-preview">
+
+  {/* Contact CTA */}
+  <section class="cta-section">
     <div class="container">
-      <h2 class="section-title">Galerie</h2>
-      <div class="gallery-strip">
-        <img src="/images/gallery-1.jpg" alt="Chocolaterie Perrier" loading="lazy" />
-        <img src="/images/gallery-2.jpg" alt="Chocolaterie Perrier" loading="lazy" />
-        <img src="/images/gallery-3.jpg" alt="Chocolaterie Perrier" loading="lazy" />
-        <img src="/images/gallery-4.jpg" alt="Chocolaterie Perrier" loading="lazy" />
-      </div>
-      <a href="/galerie/" class="see-all">Explorer la galerie →</a>
+      <h2>Venez nous visiter</h2>
+      <p>Avenue de la Gare 34 · 1022 Chavannes-près-Renens</p>
+      <a href="mailto:manifestations@chavannes.ch">manifestations@chavannes.ch</a>
     </div>
   </section>
 </Layout>
-
-<style>
-  .hero {
-    min-height: 60vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg, #f5f0e8 0%, #fff 100%);
-    padding: 4rem 2rem;
-    text-align: center;
-  }
-  
-  .hero-title {
-    font-size: clamp(2.5rem, 6vw, 4rem);
-    font-weight: 300;
-    letter-spacing: 0.15em;
-    color: #222;
-    margin-bottom: 1rem;
-    text-transform: uppercase;
-  }
-  
-  .hero-subtitle {
-    font-size: 1.1rem;
-    color: #666;
-    letter-spacing: 0.05em;
-  }
-  
-  .intro-section {
-    padding: 4rem 0;
-    background: #fff;
-  }
-  
-  .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 2rem;
-  }
-  
-  .lead-text {
-    font-size: 1.25rem;
-    line-height: 1.7;
-    color: #444;
-    max-width: 800px;
-    margin: 0 auto;
-    text-align: center;
-  }
-  
-  .main-nav-desktop {
-    background: #fafafa;
-    padding: 2rem 0;
-    border-top: 1px solid #eee;
-    border-bottom: 1px solid #eee;
-  }
-  
-  .main-nav-desktop ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 2.5rem;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-  
-  .main-nav-desktop a {
-    color: #333;
-    text-decoration: none;
-    font-size: 0.95rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    transition: color 0.2s;
-  }
-  
-  .main-nav-desktop a:hover {
-    color: #b8860b;
-  }
-  
-  .section-title {
-    font-size: 1.8rem;
-    font-weight: 300;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    text-align: center;
-    margin-bottom: 2rem;
-    color: #222;
-  }
-  
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 1rem;
-  }
-  
-  .grid-item {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    padding: 1rem;
-    border-radius: 4px;
-    transition: background 0.2s;
-    text-decoration: none;
-    color: inherit;
-  }
-  
-  .grid-item:hover {
-    background: #f5f5f5;
-  }
-  
-  .grid-dot {
-    width: 6px;
-    height: 6px;
-    background: #b8860b;
-    border-radius: 50%;
-    flex-shrink: 0;
-  }
-  
-  .grid-name {
-    font-size: 0.95rem;
-    letter-spacing: 0.03em;
-  }
-  
-  .see-all {
-    display: block;
-    text-align: center;
-    margin-top: 2rem;
-    color: #b8860b;
-    text-decoration: none;
-    font-size: 0.95rem;
-    letter-spacing: 0.05em;
-  }
-  
-  .gallery-preview {
-    padding: 4rem 0;
-    background: #fafafa;
-  }
-  
-  .gallery-strip {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 1rem;
-    margin-bottom: 2rem;
-  }
-  
-  .gallery-strip img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 2px;
-  }
-  
-  @media (max-width: 768px) {
-    .main-nav-desktop ul {
-      flex-direction: column;
-      align-items: center;
-      gap: 1rem;
-    }
-    
-    .grid {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>
-
-<script>
-  // Mobile menu toggle logic
-  const menuToggle = document.querySelector('.menu-toggle');
-  const mainNav = document.querySelector('.main-nav');
-  if (menuToggle && mainNav) {
-    menuToggle.addEventListener('click', () => {
-      mainNav.classList.toggle('active');
-    });
-  }
-</script>

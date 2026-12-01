@@ -1,0 +1,105 @@
+---
+import Layout from "../components/Layout.astro";
+
+export const head = {
+  title: "Ateliers – Chocolaterie Perrier",
+  description: "Plus de vingt ateliers d'artistes, artisans et entreprises installés dans l'ancienne chocolaterie industrielle de Chavannes-près-Renens.",
+};
+
+const ateliers = [
+  { slug: "copystart", name: "Copystart", img: "/images/ateliers/copystart/mg_0229.jpg", category: "Impression numérique" },
+  { slug: "acade", name: "Académie Académique", img: "/images/ateliers/acade/img_2665.jpeg", category: "Art" },
+  { slug: "anne-peverelli", name: "Anne Peverelli", img: "/images/ateliers/anne-peverelli/mg_0607.jpg", category: "Art-thérapie" },
+  { slug: "cindy-jaunin", name: "Cindy Jaunin", img: "/images/ateliers/cindy-jaunin3.jpg", category: "Bijoux" },
+  { slug: "dominique-troillet", name: "Dominique Troillet", img: "/images/ateliers/dt-ateliers.jpg", category: "Photographie" },
+  { slug: "editions-empreintes", name: "Éditions Empreintes", img: "/images/ateliers/empreintes-ateliers.jpg", category: "Édition" },
+  { slug: "emmanuel-baud", name: "Emmanuel Baud", img: "/images/ateliers/baud/baud1.jpg", category: "Art" },
+  { slug: "eva-ascoli", name: "Eva Ascoli", img: "/images/ateliers/eva2.jpg", category: "Thérapie" },
+  { slug: "field-of-practice", name: "Field of Practice", img: "/images/field-of-practice-1024x683.jpg", category: "Design" },
+  { slug: "florence-gaist", name: "Florence Gaist", img: "/images/ateliers/gaist/mg_9302.jpg", category: "Art" },
+  { slug: "h-projects", name: "H.Projects", img: "/images/ateliers/h-projects/kocer6.jpg", category: "Architecture" },
+  { slug: "jean-scheurer", name: "Les Ami·es de Jean Scheurer", img: "/images/ateliers/jeanscheurer/mg_8854.jpg", category: "Arts plastiques" },
+  { slug: "joaquim-evers", name: "Joaquim Evers", img: "/images/ateliers/evers/jeversmarbre.jpg", category: "Sculpture" },
+  { slug: "interval-paysage", name: "Interval Paysage", img: "/images/ateliers/AtelierrInterval_1.jpg", category: "Architecture paysagiste" },
+  { slug: "katherine-muller", name: "Katherine Müller", img: "/images/ateliers/km1.jpg", category: "Art" },
+  { slug: "lorenz-nussbaumer", name: "Lorenz Nussbaumer", img: "/images/ateliers/nuss2.jpg", category: "Design" },
+  { slug: "lumiere-brute-studio", name: "Lumière Brute Studio", img: "/images/choco4-1024x683.jpg", category: "Photographie" },
+  { slug: "marco-k", name: "Marco K", img: "/images/ateliers/marcok1.jpg", category: "Design" },
+  { slug: "meca-pro-automobile", name: "Meca Pro Automobile", img: "/images/ateliers/meca.jpg", category: "Mécanique" },
+  { slug: "mk-aperti", name: "MK Aperti", img: "/images/ateliers/mk2.jpg", category: "Design" },
+  { slug: "michel-blondel", name: "Michel Blondel", img: "/images/ateliers/michel.jpg", category: "Arts plastiques" },
+  { slug: "nora-delanoe", name: "Nora Delanoë", img: "/images/ateliers/nora-delanoe3.jpg", category: "Art" },
+  { slug: "pci-ouest-lausannois", name: "PCI Ouest Lausannois", img: "/images/ateliers/pcie/20220925.jpg", category: "Protection civile" },
+  { slug: "pont-12", name: "Pont 12 Architectes", img: "/images/ateliers/pont12.jpg", category: "Architecture" },
+  { slug: "schauenberg", name: "Jean Claude Schauenberg", img: "/images/ateliers/schauenberg/mg_0467.jpg", category: "Photographie" },
+  { slug: "silvia-weber", name: "Silvia Weber", img: "/images/ateliers/silvia-weber9.jpg", category: "Gravure" },
+  { slug: "studio-dinguerie", name: "Studio Dinguerie", img: "/images/ateliers/studio-dinguerie.jpg", category: "Design" },
+  { slug: "virolaine-knecht", name: "Violaine Knecht", img: "/images/ateliers/violaine-knecht2.jpg", category: "Bijoux" },
+  { slug: "atelier-poisson", name: "Atelier Poisson", img: "/images/ateliers/atelier-poisson.jpg", category: "Graphisme" },
+  { slug: "encre-plomb", name: "Encre & Plomb", img: "/images/ateliers/encre-plomb10.jpg", category: "Imprimerie historique" },
+  { slug: "chocolectif", name: "Chocollectif", img: "/images/ateliers/chocolectif.jpg", category: "Artisanat" },
+  { slug: "anne-cecile-moser", name: "Anne-Cécile Moser", img: "/images/anne-cecile-moser-1024x683.jpg", category: "Design" },
+];
+
+export const head_data = {
+  title: "Ateliers – Chocolaterie Perrier",
+  description: "Découvrez les plus de vingt ateliers installés dans l'ancienne chocolaterie : artistes, artisans, architectes, imprimeurs...",
+  ogType: "website",
+};
+---
+
+<Layout>
+  <section class="page-header">
+    <div class="container">
+      <h1>Les Ateliers</h1>
+      <p>
+        La Chocolaterie de Chavannes est un exemple parmi tant d'autres dans l'Ouest lausannois.
+        Jadis une usine prospère et fierté du quartier, elle a ensuite connu le déclin avant de disparaître.
+        Aujourd'hui, elle offre des espaces de liberté et d'opportunité, conférant à l'Ouest lausannois
+        son caractère unique.
+      </p>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="container">
+      <div class="atelier-grid">
+        {ateliers.map((atelier) => (
+          <a href={`/ateliers/${atelier.slug}/`} class="atelier-card">
+            <div class="atelier-card-img">
+              <img src={atelier.img} alt={atelier.name} loading="lazy" />
+            </div>
+            <div class="atelier-card-body">
+              <h3>{atelier.name}</h3>
+              <span class="atelier-category">{atelier.category}</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style is:global>
+  .page-header { padding: 4rem 0 2rem; text-align: center; }
+  .page-header h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .page-header p { color: var(--color-muted); max-width: 700px; margin: 0 auto; line-height: 1.6; }
+  .content-section { padding: 3rem 0 4rem; }
+  .atelier-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+  .atelier-card {
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+  .atelier-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+  .atelier-card-img { aspect-ratio: 4/3; overflow: hidden; }
+  .atelier-card-img img { width: 100%; height: 100%; object-fit: cover; }
+  .atelier-card-body { padding: 1rem; }
+  .atelier-card-body h3 { margin: 0 0 0.25rem; font-size: 1rem; }
+  .atelier-category { color: var(--color-accent); font-size: 0.85rem; }
+</style>
