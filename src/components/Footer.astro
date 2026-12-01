@@ -1,0 +1,111 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Chocolaterie Perrier</h3>
+        <address>
+          Avenue de la Gare 34<br />
+          1022 Chavannes-près-Renens<br />
+          Suisse
+        </address>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>
+          <a href="mailto:manifestations@chavannes.ch">manifestations@chavannes.ch</a>
+        </p>
+        <p>Projet initié par la Commune de Chavannes-près-Renens</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="/portes-ouvertes">Portes Ouvertes</a></li>
+          <li><a href="/aujourdhui">Aujourd'hui</a></li>
+          <li><a href="/histoire">Histoire</a></li>
+          <li><a href="/ateliers">Ateliers</a></li>
+          <li><a href="/galerie">Galerie</a></li>
+          <li><a href="/actualites">Actualités</a></li>
+          <li><a href="/pratique">Pratique</a></li>
+          <li><a href="/association">Association</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; {new Date().getFullYear()} Chocolaterie Perrier. Tous droits réservés.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: #1a1a1a;
+    color: #fff;
+    padding: 3rem 0 1.5rem;
+    margin-top: 4rem;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  
+  .footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+  }
+  
+  .footer-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #b8860b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .footer-section address {
+    font-style: normal;
+    line-height: 1.8;
+    opacity: 0.9;
+  }
+  
+  .footer-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  
+  .footer-section a:hover {
+    color: #b8860b;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-section li {
+    margin-bottom: 0.5rem;
+  }
+  
+  .footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 1.5rem;
+    text-align: center;
+    opacity: 0.7;
+    font-size: 0.9rem;
+  }
+  
+  @media (max-width: 768px) {
+    .footer-content {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  }
+</style>

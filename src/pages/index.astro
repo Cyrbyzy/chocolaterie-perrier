@@ -1,0 +1,314 @@
+---
+import Layout from "../components/Layout.astro";
+
+export const head = {
+  title: "Accueil",
+  description: "La Chocolaterie Perrier est un lieu vivant à Chavannes-près-Renens, hébergeant artistes, artisans et entreprises dans l'ancienne usine de chocolat.",
+  keywords: `"chocolaterie, perrier, chavannes-près-renens, atelier, art, culture, lausanne"`
+};
+
+const navLinks = [
+  { href: "/portes-ouvertes/", label: "Portes Ouvertes" },
+  { href: "/aujourdhui/", label: "Aujourd'hui" },
+  { href: "/histoire/", label: "Histoire" },
+  { href: "/ateliers/", label: "Ateliers" },
+  { href: "/galerie/", label: "Galerie" },
+  { href: "/actualites/", label: "Actualités" },
+  { href: "/pratique/", label: "Pratique" },
+  { href: "/association/", label: "Association" },
+];
+
+const ateliers = [
+  { slug: "copystart", name: "Copystart" },
+  { slug: "acade", name: "Acade" },
+  { slug: "anne-peverelli", name: "Anne Peverelli" },
+  { slug: "cindy-jaunin", name: "Cindy Jaunin" },
+  { slug: "dominique-troillet", name: "Dominique Troillet" },
+  { slug: "editions-empreintes", name: "Éditions Empreintes" },
+  { slug: "emmanuel-baud", name: "Emmanuel Baud" },
+  { slug: "eva-ascoli", name: "Eva Ascoli" },
+  { slug: "field-of-practice", name: "Field of Practice" },
+  { slug: "florence-gaist", name: "Florence Gaist" },
+  { slug: "h-projects", name: "H.Projects" },
+  { slug: "jean-scheurer", name: "Jean Scheurer" },
+  { slug: "joaquim-evers", name: "Joaquim Evers" },
+  { slug: "interval-paysage", name: "Interval Paysage" },
+  { slug: "katherine-muller", name: "Katherine Müller" },
+  { slug: "lorenz-nussbaumer", name: "Lorenz Nussbaumer" },
+  { slug: "lumiere-brute-studio", name: "Lumière Brute Studio" },
+  { slug: "marco-k", name: "Marco K" },
+  { slug: "meca-pro-automobile", name: "Meca Pro Automobile" },
+  { slug: "mk", name: "MK" },
+  { slug: "michel-blondel", name: "Michel Blondel" },
+  { slug: "nora-delanoe", name: "Nora Delanoë" },
+  { slug: "pci-ouest-lausannois", name: "PCI Ouest Lausannois" },
+  { slug: "pont-12", name: "Pont 12 Architectes" },
+  { slug: "schauenberg", name: "Jean Claude Schauenberg" },
+  { slug: "silvia-weber", name: "Silvia Weber" },
+  { slug: "studio-dinguerie", name: "Studio Dinguerie" },
+  { slug: "virolaine-knecht", name: "Violaine Knecht" },
+  { slug: "atelier-poisson", name: "Atelier Poisson" },
+  { slug: "encre-plomb", name: "Encre & Plomb" },
+  { slug: "chocolectif", name: "Chocollectif" },
+  { slug: "anne-cecile-moser", name: "Anne Cécile Moser" },
+];
+
+// JSON-LD for Organization
+const orgSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Chocolaterie Perrier",
+  "url": "https://chocolaterieperrier.ch",
+  "logo": "https://chocolaterieperrier.ch/images/logo.svg",
+  "description": "Ancienne chocolaterie réhabilitée en espace culturel et atelier à Chavannes-près-Renens",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenue de la Gare 34",
+    "addressLocality": "Chavannes-près-Renens",
+    "postalCode": "1022",
+    "addressCountry": "CH"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "manifestations@chavannes.ch"
+  },
+  "sameAs": []
+};
+---
+
+<Layout frontmatter={head}>
+  <script type="application/ld+json">
+    {JSON.stringify(orgSchema)}
+  </script>
+  
+  {/* Hero */}
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 class="hero-title">Chocolaterie Perrier</h1>
+      <p class="hero-subtitle">Avenue de la Gare 34 · 1022 Chavannes-près-Renens</p>
+    </div>
+  </section>
+  
+  {/* Intro */}
+  <section class="intro-section">
+    <div class="container">
+      <p class="lead-text">
+        Jadis une usine prospère et fierté du quartier, elle a ensuite connu le déclin avant de disparaître. 
+        Aujourd'hui, la Chocolaterie de Chavannes offre des espaces de liberté et d'opportunité, conférant 
+        à l'Ouest lausannois son caractère unique.
+      </p>
+    </div>
+  </section>
+  
+  {/* Navigation */}
+  <nav class="main-nav-desktop" aria-label="Navigation principale">
+    <ul>
+      {navLinks.map((link) => (
+        <li><a href={link.href}>{link.label}</a></li>
+      ))}
+    </ul>
+  </nav>
+  
+  {/* Ateliers grid preview */}
+  <section class="ateliers-preview">
+    <div class="container">
+      <h2 class="section-title">Les Ateliers</h2>
+      <div class="grid">
+        {ateliers.slice(0, 8).map((atelier) => (
+          <a href={`/ateliers/${atelier.slug}/`} class="grid-item">
+            <span class="grid-dot"></span>
+            <span class="grid-name">{atelier.name}</span>
+          </a>
+        ))}
+      </div>
+      <a href="/ateliers/" class="see-all">Voir tous les ateliers →</a>
+    </div>
+  </section>
+  
+  {/* Gallery preview */}
+  <section class="gallery-preview">
+    <div class="container">
+      <h2 class="section-title">Galerie</h2>
+      <div class="gallery-strip">
+        <img src="/images/gallery-1.jpg" alt="Chocolaterie Perrier" loading="lazy" />
+        <img src="/images/gallery-2.jpg" alt="Chocolaterie Perrier" loading="lazy" />
+        <img src="/images/gallery-3.jpg" alt="Chocolaterie Perrier" loading="lazy" />
+        <img src="/images/gallery-4.jpg" alt="Chocolaterie Perrier" loading="lazy" />
+      </div>
+      <a href="/galerie/" class="see-all">Explorer la galerie →</a>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .hero {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #f5f0e8 0%, #fff 100%);
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+  
+  .hero-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    color: #222;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    letter-spacing: 0.05em;
+  }
+  
+  .intro-section {
+    padding: 4rem 0;
+    background: #fff;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  
+  .lead-text {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    color: #444;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .main-nav-desktop {
+    background: #fafafa;
+    padding: 2rem 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .main-nav-desktop ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .main-nav-desktop a {
+    color: #333;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  
+  .main-nav-desktop a:hover {
+    color: #b8860b;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #222;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+  
+  .grid-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    border-radius: 4px;
+    transition: background 0.2s;
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .grid-item:hover {
+    background: #f5f5f5;
+  }
+  
+  .grid-dot {
+    width: 6px;
+    height: 6px;
+    background: #b8860b;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  
+  .grid-name {
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+  }
+  
+  .see-all {
+    display: block;
+    text-align: center;
+    margin-top: 2rem;
+    color: #b8860b;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.05em;
+  }
+  
+  .gallery-preview {
+    padding: 4rem 0;
+    background: #fafafa;
+  }
+  
+  .gallery-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .gallery-strip img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 2px;
+  }
+  
+  @media (max-width: 768px) {
+    .main-nav-desktop ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script>
+  // Mobile menu toggle logic
+  const menuToggle = document.querySelector('.menu-toggle');
+  const mainNav = document.querySelector('.main-nav');
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener('click', () => {
+      mainNav.classList.toggle('active');
+    });
+  }
+</script>

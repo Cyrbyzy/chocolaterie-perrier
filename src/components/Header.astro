@@ -1,0 +1,167 @@
+---
+
+const navLinks = [
+  { href: "/portes-ouvertes", label: "Portes Ouvertes" },
+  { href: "/aujourdhui", label: "Aujourd'hui" },
+  { href: "/histoire", label: "Histoire" },
+  { href: "/ateliers", label: "Ateliers" },
+  { href: "/galerie", label: "Galerie" },
+  { href: "/actualites", label: "Actualités" },
+  { href: "/pratique", label: "Pratique" },
+  { href: "/association", label: "Association" },
+];
+---
+
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="logo-link">
+      <img src="/images/menu/logo.svg" alt="Chocolaterie Perrier" loading="lazy" />
+    </a>
+    
+    <button class="menu-toggle" aria-label="Menu">
+      <span class="hamburger"></span>
+      <span class="hamburger"></span>
+      <span class="hamburger"></span>
+    </button>
+    
+    <nav class="main-nav">
+      <button class="close-menu" aria-label="Fermer le menu">✕</button>
+        <ul>
+          {navLinks.map((link) => (
+            <li><a href={link.href}>{link.label}</a></li>
+          ))}
+        </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #f0f0f0;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  
+  .site-header > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+  }
+  
+  .logo-link img {
+    height: 40px;
+    width: auto;
+  }
+  
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+  }
+  
+  .hamburger {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #333;
+  }
+  
+  .main-nav {
+    display: flex;
+    align-items: center;
+  }
+  
+  .main-nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+  }
+  
+  .main-nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  
+  .main-nav a:hover {
+    color: #b8860b;
+  }
+  
+  .close-menu {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+  }
+  
+  @media (max-width: 768px) {
+    .menu-toggle {
+      display: flex;
+    }
+    
+    .main-nav {
+      display: none;
+      position: absolute;
+      top: 70px;
+      left: 0;
+      right: 0;
+      background: white;
+      padding: 2rem;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .main-nav.active {
+      display: block;
+    }
+    
+    .main-nav ul {
+      flex-direction: column;
+      gap: 1rem;
+    }
+    
+    .close-menu {
+      display: block;
+    }
+  }
+</style>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.main-nav');
+  const closeBtn = document.querySelector('.close-menu');
+  
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+    
+    closeBtn?.addEventListener('click', () => {
+      nav.classList.remove('active');
+    });
+  }
+</script>

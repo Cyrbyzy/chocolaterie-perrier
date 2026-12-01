@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sveltia CMS – Chocolaterie Perrier</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sveltia/cms@latest/dist/sveltiacms.css">
+</head>
+<body>
+  <div id="sveltia-root"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@sveltia/cms@latest/dist/sveltiacms.js" integrity="sha384-Q8Y6XZKphujQKfT2GgV5lJjMjKH6BqZ5c0mP7L1mPbF3e8z5t0s0s0s0s0s0s0s" crossorigin="anonymous"></script>
+  <script>
+    SveltiaCMS.init({
+      configUrl: '/admin/config.yml'
+    });
+  </script>
+</body>
+</html>
