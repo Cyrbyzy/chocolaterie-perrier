@@ -10,8 +10,8 @@ backend:
   repo: Cyrbyzy/chocolaterie-perrier
   branch: main
   open_url: true
-  # Use access_token for personal development; for production use an OAuth proxy
-  # access_token: "ghp_xxxxxxxxxxxx"
+  api_root: https://cms-proxy.cyril-3ec.workers.dev
+  identify: false
 
 # Media folders
 media_folder: public/images
