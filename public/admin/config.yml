@@ -4,13 +4,16 @@ site_url: "https://chocolaterieperrier.ch"
 site_description: "Ancienne chocolaterie réhabilitée en espace culturel et atelier à Chavannes-près-Renens"
 logo_url: "/images/logo.svg"
 
-# Auth — OAuth via Cloudflare Worker (no tokens in repo)
+# Auth — GitHub OAuth via Cloudflare Worker (cms-proxy). No tokens in repo.
+# Sveltia CMS opens a popup at base_url/auth; the worker exchanges the code with
+# GitHub using its client secret and passes the token back via postMessage.
 backend:
   name: github
   repo: Cyrbyzy/chocolaterie-perrier
   branch: main
-  open_url: true
-  api_root: https://cms-proxy.cyril-3ec.workers.dev
+  base_url: https://cms-proxy.cyril-3ec.workers.dev
+  auth_endpoint: auth
+  site_domain: chocolaterie-perrier.pages.dev
 
 # Media folders
 media_folder: public/images
@@ -48,7 +51,7 @@ collections:
       - label: Page slug
         name: path
         widget: string
-        pattern: ["^(portes-ouvertes|aujourdhui|histoire|galerie|actualites|pratique|association)$", "Must be one of the predefined slugs"]
+        pattern: ["^(portes-ouvertes|aujourdhui|hsgalerie|actualites|pratique|association)$", "Must be one of the predefined slugs"]
       - label: Title
         name: title
         widget: string
