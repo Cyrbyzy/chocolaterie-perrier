@@ -1,0 +1,172 @@
+html,
+body {
+	height: 100%;
+	margin: 0;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+}
+
+.site-content {
+	flex: 1 0 auto;
+}
+
+.site-foot {
+	width: 100%;
+	max-width: 100%;
+	background-color: #000;
+	display: flex;
+	align-items: center;
+	padding-top: 5vw;
+	padding-bottom: 5vw;
+	padding-left: 2.34375vw;
+	padding-right: 2.34375vw;
+	margin-top: 5vw;
+}
+
+.site-foot #address-foot {
+	font-family: 'Founders Grotesk', sans-serif;
+	font-size: 1.25rem;
+	line-height: 22px !important;
+	color: white;
+	margin: 0;
+	padding: 0 !important;
+	width: 300px !important;
+}
+
+.site-foot #logo-chavannes-foot {
+	right: 20vw;
+	margin-bottom: 6px;
+	width: 159px;
+	height: 61px;
+	color: white;
+}
+
+.right-element {
+	width: min-content;
+	margin-left: auto;
+	text-align: end;
+	justify-content: flex-end;
+}
+
+.site-foot a {
+	text-decoration: none;
+	color: white;
+}
+
+.site-foot a:hover{
+	cursor: pointer;
+}
+
+.logo-credits {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-credits::before {
+    content: '';
+    display: inline-block;
+    vertical-align: middle;
+}
+
+#logo-chavannes-foot,
+#address-foot {
+    /* display: inline-block; */
+    vertical-align: middle;
+}
+
+
+.logo-credits {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    width: 100%;
+}
+
+#address-foot {
+    grid-column: 1;
+	padding-bottom: 5vw;
+}
+
+#logo-chavannes-foot {
+    grid-column: 2;
+}
+
+.right-element {
+    grid-column: 5;
+    text-align: left;
+}
+
+#credits.right-element .p2  {
+	font-size: 15px !important;
+	line-height: 13px !important;
+	padding: 0 !important;
+	justify-self: end;
+	align-self: end;
+}
+
+@media (max-width: 800px) {
+
+	.site-foot {
+		padding: 15px;
+	}
+
+    .logo-credits {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+    }
+
+    #address-foot {
+        grid-column: 1 / -1;
+		grid-row: 1;
+    }
+
+    #logo-chavannes-foot {
+		margin-top: 5vw;
+        grid-column: 1;
+        grid-row: 2;
+		width: 104px !important;
+		height: 45px !important;
+    }
+
+	.right-element .p2 {
+		font-size: 11px !important;
+		line-height: 11px !important;
+		padding: 0 !important;
+		/* justify-self: end;
+		align-self: end; */
+	}
+
+	.photo-credits {
+		font-size: 10px !important;
+	}
+
+    .right-element {
+		width: max-content;
+		margin-top: 5vw;
+		margin-left: -20px !important;
+        grid-column: 2;
+        grid-row: 2;
+        text-align: left;
+    }
+	
+	.right-element #address-foot.p2 {
+		line-height: 11px !important;
+		align-self: end;
+	}
+
+	.site-foot #address-foot {
+		font-family: 'Founders Grotesk', sans-serif;
+		font-size: 1.25rem;
+		line-height: 1.25rem !important;
+	}
+
+	#credits.right-element .p2 {
+		font-size: 11px !important;
+		width: fit-content !important;
+	}
+}

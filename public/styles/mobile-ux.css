@@ -1,0 +1,128 @@
+/* mobile-ux.css — mobile usability improvements layered on top of the
+   faithful replica of the original theme CSS. Desktop appearance untouched:
+   every rule is either scoped to interactive controls or inside the
+   max-width: 800px breakpoint the original theme already uses. */
+
+/* --- Global safeguards (all viewports) --- */
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img,
+svg,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* --- Tap targets: buttons and menu controls ≥44×44 px --- */
+.burger-btn {
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: center;
+}
+
+.close-menu img {
+  cursor: pointer;
+  padding: 8px;
+  box-sizing: content-box;
+  min-width: 28px;
+  min-height: 28px;
+}
+
+/* Overlay menu links: comfortable tap height */
+.custom-menu-overlay ul li a {
+  display: block;
+  min-height: 44px;
+}
+
+/* --- Carousel arrows as tap targets --- */
+.gallery-prev,
+.gallery-next {
+  padding: 12px;
+  box-sizing: content-box;
+}
+
+/* --- Expand (+/−) buttons on Histoire --- */
+.expand-btn {
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+/* --- Atelier prev/next navigation --- */
+.navigation-atelier .nav-link {
+  min-height: 44px;
+  padding: 4px 0;
+}
+
+/* --- Mobile (≤800px, same breakpoint as the original theme) --- */
+@media (max-width: 800px) {
+  /* Keep long words / URLs from forcing horizontal scroll */
+  p, li, h1, h2, h3, h4 {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  /* Footer: stack credits without overflow */
+  .site-foot {
+    overflow-wrap: break-word;
+  }
+
+  .site-foot a {
+    min-height: 44px;
+    display: inline-block;
+  }
+
+  /* Overlay menu: full-height, scrollable, large targets */
+  .custom-menu-overlay {
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    align-items: flex-start;
+  }
+
+  .custom-menu-overlay ul {
+    padding: 120px 0 40px;
+  }
+
+  .custom-menu-overlay ul li a {
+    min-height: 48px;
+    line-height: 48px;
+  }
+
+  /* Map tooltip on ateliers: keep inside viewport */
+  #tooltip {
+    max-width: 90vw;
+    overflow-wrap: break-word;
+  }
+
+  /* Ateliers map: touch-friendly — allow horizontal pan instead of squeeze */
+  .atelier-map {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    justify-content: flex-start;
+  }
+
+  .atelier-map svg {
+    min-width: 560px;
+  }
+
+  /* Links inside body copy get a bigger tap area */
+  .site-content p a {
+    padding: 4px 0;
+    display: inline-block;
+  }
+
+  /* Pratique page iframe/map: sensible height, no overflow */
+  #googlemap iframe {
+    width: 100%;
+    max-width: 100%;
+  }
+}

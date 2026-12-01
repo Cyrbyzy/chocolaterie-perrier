@@ -1,18 +1,19 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
   <title>Sveltia CMS – Chocolaterie Perrier</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sveltia/cms@latest/dist/sveltiacms.css">
 </head>
 <body>
-  <div id="sveltia-root"></div>
-  <script src="https://cdn.jsdelivr.net/npm/@sveltia/cms@latest/dist/sveltiacms.js" integrity="sha384-Q8Y6XZKphujQKfT2GgV5lJjMjKH6BqZ5c0mP7L1mPbF3e8z5t0s0s0s0s0s0s0s" crossorigin="anonymous"></script>
-  <script>
-    SveltiaCMS.init({
-      configUrl: '/admin/config.yml'
-    });
-  </script>
+  <!--
+    Sveltia CMS (https://sveltiacms.app/docs/start) — official CDN loader.
+    No SRI hash on purpose: the upstream docs explicitly require the unversioned
+    URL (each release changes the bundle, so a pinned integrity hash would break
+    every update), and unpkg serves it over HTTPS with provenance-signed releases.
+    No type="module" either — the bundle is not an ES module.
+  -->
+  <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
 </body>
 </html>

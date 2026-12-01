@@ -1,93 +1,97 @@
-# Site configuration
-site_name: "Chocolaterie Perrier"
-site_url: "https://chocolaterieperrier.ch"
-site_description: "Ancienne chocolaterie réhabilitée en espace culturel et atelier à Chavannes-près-Renens"
-logo_url: "/images/logo.svg"
-# Sveltia CMS auth — replace with real token from https://github.com/settings/tokens (repo scope)
-# Or create a Cloudflare Worker for OAuth proxy at https://sveltiacms.app/docs/recipes/oauth-proxy-cloudflare-workers
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+# Auth — GitHub OAuth via Cloudflare Worker (cms-proxy). No tokens in repo.
+# Sveltia CMS opens a popup at base_url/auth; the worker exchanges the code with
+# GitHub using its client secret and passes the token back via postMessage.
 backend:
   name: github
   repo: Cyrbyzy/chocolaterie-perrier
   branch: main
-  open_url: true
-  # Use access_token for personal development; for production use an OAuth proxy
-  # access_token: "ghp_xxxxxxxxxxxx"
+  base_url: https://cms-proxy.cyril-3ec.workers.dev
+  auth_endpoint: auth
+  site_domain: chocolaterie-perrier.pages.dev
 
 # Media folders
 media_folder: public/images
 public_folder: /images
-  
-# Collections
+
+# Astro files have JavaScript (not YAML) frontmatter, so they must use the
+# `raw` format with a single `body` code field (see sveltiacms.app/docs/collections/entries/formats).
+# Editing a page = editing its source code directly in the CMS code editor.
 collections:
-  # Home page collection
+  # Home page
   - name: home
     label: "Page d'accueil"
-    folder: src/pages
-    create: false
-    extension: astro
-    format: yaml-frontmatter
-    fields:
-      - label: Title
-        name: title
-        widget: string
-      - label: Description
-        name: description
-        widget: string
-      - label: Keywords
-        name: keywords
-        widget: string
+    editor:
+      preview: false
+    files:
+      - name: index
+        label: "Accueil (index.astro)"
+        file: src/pages/index.astro
+        format: raw
+        fields:
+          - { name: body, label: index.astro, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
 
-  # Main content collections
+  # Main pages (one entry per Astro file)
   - name: pages
     label: "Pages principales"
-    folder: src/pages
-    create: false
-    extension: astro
-    format: yaml-frontmatter
-    summary: "{{{title}}}"
-    fields:
-      - label: Page slug
-        name: path
-        widget: string
-        pattern: ["^(portes-ouvertes|aujourdhui|histoire|galerie|actualites|pratique|association)$", "Must be one of the predefined slugs"]
-      - label: Title
-        name: title
-        widget: string
-      - label: Description
-        name: description
-        widget: string
-        required: false
-      - label: Body Content
-        name: body
-        widget: markdown
-        required: false
+    editor:
+      preview: false
+    files:
+      - name: portes-ouvertes
+        label: "Portes Ouvertes"
+        file: src/pages/portes-ouvertes.astro
+        format: raw
+        fields:
+          - { name: body, label: portes-ouvertes.astro, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
+      - name: aujourdhui
+        label: "Aujourd'hui"
+        file: src/pages/aujourdhui.astro
+        format: raw
+        fields:
+          - { name: body, label: aujourdhui.astro, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
+      - name: histoire
+        label: "Histoire"
+        file: src/pages/histoire.astro
+        format: raw
+        fields:
+          - { name: body, label: histoire.astro, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
+      - name: galerie
+        label: "Galerie"
+        file: src/pages/galerie.astro
+        format: raw
+        fields:
+          - { name: body, label: galerie.astro, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
+      - name: actualites
+        label: "Actualités"
+        file: src/pages/actualites.astro
+        format: raw
+        fields:
+          - { name: body, label: actualites.astro, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
+      - name: pratique
+        label: "Pratique"
+        file: src/pages/pratique.astro
+        format: raw
+        fields:
+          - { name: body, label: pratique.astro, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
+      - name: association
+        label: "Association"
+        file: src/pages/association.astro
+        format: raw
+        fields:
+          - { name: body, label: association.astro, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
 
-  # Atelier collection
+  # Ateliers — content lives in the src/data/ateliers.ts data file
+  # (rendered by src/pages/ateliers/[slug].astro). Edit descriptions,
+  # images and addresses there.
   - name: ateliers
     label: "Ateliers"
-    folder: src/pages/ateliers
-    create: true
-    extension: astro
-    format: yaml-frontmatter
-    summary: "{{{title}}}"
-    identifier_field: title
-    fields:
-      - label: Slug
-        name: slug
-        widget: hidden
-      - label: Title
-        name: title
-        widget: string
-      - label: Description
-        name: description
-        widget: string
-      - label: Hero Image
-        name: image
-        widget: image
-        required: false
-        media_folder: /images/ateliers
-        allow_paths: true
-      - label: Body Content
-        name: body
-        widget: markdown
-        required: false
+    editor:
+      preview: false
+    files:
+      - name: ateliers
+        label: "Liste des ateliers (ateliers.ts)"
+        file: src/data/ateliers.ts
+        format: raw
+        fields:
+          - { name: body, label: ateliers.ts, widget: code, output_code_only: true, allow_language_selection: false, default_language: javascript }
