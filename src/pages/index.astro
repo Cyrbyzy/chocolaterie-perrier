@@ -3,10 +3,10 @@ import Layout from "../components/Layout.astro";
 import { pageByName } from "../data/pages";
 import { loadHtml } from "../data/loadHtml";
 
-const p = pageByName("root");
+const p = pageByName("home");
 const html = loadHtml(p.file);
 ---
 
-<Layout title={p.title} bodyClass={p.bodyClass} landing={p.kind === "landing"}>
+<Layout title={p.title} bodyClass={p.bodyClass} scripts={p.scripts}>
   <Fragment set:html={html} />
 </Layout>

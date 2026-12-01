@@ -1,12 +1,19 @@
 ---
-import Layout from "../components/Layout.astro";
-import { pageByName } from "../data/pages";
-import { loadHtml } from "../data/loadHtml";
-
-const p = pageByName("home");
-const html = loadHtml(p.file);
+// /home/ is kept so existing links and bookmarks don't 404.
+// The home content now lives at / (root); this page redirects there.
 ---
 
-<Layout title={p.title} bodyClass={p.bodyClass} scripts={p.scripts}>
-  <Fragment set:html={html} />
-</Layout>
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chocolaterie Perrier</title>
+  <meta http-equiv="refresh" content="0;url=/" />
+  <link rel="canonical" href="https://chocolaterieperrier.ch/" />
+  <meta name="robots" content="noindex" />
+</head>
+<body>
+  <p>Redirection vers la <a href="/">page d'accueil</a>…</p>
+</body>
+</html>
